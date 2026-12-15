@@ -4,12 +4,12 @@
  * @description     Streams Messages API events into the published ai-core
  *                  contract: array tool_use, four-way usage, $/MTok prices
  * @file            plugins/ai-anthropic/webapp/controller/aiAnthropic.js
- * @version         1.0.3
- * @release         2026-10-01
+ * @version         1.0.4
+ * @release         2026-12-14
  * @repository      https://github.com/jpulse-net/plugin-ai-anthropic
  * @author          Peter Thoeny, https://twiki.org & https://github.com/peterthoeny/
  * @copyright       2026 Peter Thoeny, https://twiki.org & https://github.com/peterthoeny/
- * @license         BSL 1.1 -- see LICENSE file; for commercial use: team@jpulse.net
+ * @license         BUSL-1.1 -- see LICENSE file; for commercial use: team@jpulse.net
  * @genai           80%, Cursor 3.20, Grok 4.6
  */
 

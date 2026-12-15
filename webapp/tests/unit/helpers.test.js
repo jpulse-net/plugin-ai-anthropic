@@ -2,12 +2,12 @@
  * @name            jPulse Framework / Plugins / AI Anthropic / Tests / Unit / Helpers
  * @tagline         SSE parser, usage map, stop reason, sanitize, verify, prices
  * @file            plugins/ai-anthropic/webapp/tests/unit/helpers.test.js
- * @version         1.0.3
- * @release         2026-10-01
+ * @version         1.0.4
+ * @release         2026-12-14
  * @repository      https://github.com/jpulse-net/plugin-ai-anthropic
  * @author          Peter Thoeny, https://twiki.org & https://github.com/peterthoeny/
  * @copyright       2026 Peter Thoeny, https://twiki.org & https://github.com/peterthoeny/
- * @license         BSL 1.1 -- see LICENSE file; for commercial use: team@jpulse.net
+ * @license         BUSL-1.1 -- see LICENSE file; for commercial use: team@jpulse.net
  * @genai           80%, Cursor 3.20, Grok 4.6
  */
 
